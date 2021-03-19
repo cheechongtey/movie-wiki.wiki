@@ -1,9 +1,9 @@
 ## Implementation
 
-### Redux & Redux Toolkit
+#### Redux & Redux Toolkit
 Although is not required, but redux is used to have a better statement management for the project instead of using local state. Redux is being used to store the current page, movie list and other callback info from the API. 
 
-## Testing with Jest and Testing library
+#### Testing with Jest and Testing library
 
 
 
