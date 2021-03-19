@@ -19,3 +19,13 @@ Project has been implemented based on given requirements and below shows the com
       > Language ✅
       > Duration ✅
       > Book the movie (simulate opening of this link in a web view) ✅
+
+### Technical requirements:
+
+| iOS | Android | Hybrid / Mobile Web |
+| ----------- | ----------- | ----------- |
+| Minimum Swift 4.0 | Kotlin or Java | React based framework (reactjs, create-react-app, nextjs, etc.) |
+| Usage of RxSwift + MVVM | RxJava or RxKotlin or Coroutine | CSS or SASS or styled-component |
+| Dependency Injection | MVVM or VIPER | Use context API & hooks |
+| | Dependency Injection - Dagger or Koin or Hilt | Use correct routes, param & URL |
+| | Data Binding | |
