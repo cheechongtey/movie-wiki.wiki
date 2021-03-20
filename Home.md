@@ -23,4 +23,17 @@ Project has been implemented based on given requirements and below shows the com
       > Duration ✅
       > Book the movie (simulate opening of this link in a web view) ✅
 
+## Documentation Structure
+
+<details open="open">
+  <summary>Table of Contents</summary>
+  <ol>
+    <li><a href="https://github.com/cheechongtey/movie-wiki/wiki">Home</a></li>
+    <li><a href="https://github.com/cheechongtey/movie-wiki/wiki/Installation">Installation</a></li>
+    <li><a href="https://github.com/cheechongtey/movie-wiki/wiki/Project-Structure">Project Structure</a></li>
+    <li><a href="https://github.com/cheechongtey/movie-wiki/wiki/Implementation-&-design-considerations">Implementation & Design Considerations</a></li>
+    <li><a href="https://github.com/cheechongtey/movie-wiki/wiki/Tools-&-Library">Tools & Library</a></li>
+  </ol>
+</details>
+
 [project-screenshot]: https://github.com/cheechongtey/movie-wiki/blob/main/Palem%20Cinem.png
