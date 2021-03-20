@@ -8,6 +8,12 @@ Using npm:
 $ npm install
 ```
 
+Then create the .env file by running the below command
+
+```bash
+$ cp .env.example .env
+```
+
 ## Command
 
 > To start the project:
